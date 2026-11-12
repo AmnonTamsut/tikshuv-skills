@@ -1,0 +1,4 @@
+interface:
+  display_name: "מלווה פרויקט HTML בי״ד תקשוב"
+  short_description: "ליווי מהאתר הראשון ועד ספר הפרויקט והגנה מדומה"
+  default_prompt: "השתמש ב־$tikshuv-web-project כדי ללוות אותי בפרויקט אינטרנט בי״ד תקשוב, לפי הידע וההתקדמות שלי."
